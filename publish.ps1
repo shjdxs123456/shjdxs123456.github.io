@@ -2,7 +2,7 @@
 # 用 UTF-8 与 git 交互，避免中文提交说明变成乱码
 
 $ErrorActionPreference = 'Stop'
-[Console]::OutputEncoding = [Text.Encoding]::UTF8
+# 只影响传给 git 的文本编码，不动控制台显示编码（否则中文反而花屏）
 $OutputEncoding = [Text.Encoding]::UTF8
 Set-Location -LiteralPath $PSScriptRoot
 
