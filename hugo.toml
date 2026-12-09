@@ -1,5 +1,5 @@
 baseURL = "https://shjdxs123456.github.io/"
-title = "颜文字<('o')>的笔记"
+title = "<('o')>的笔记"
 theme = "PaperMod"
 
 languageCode = "zh-cn"
@@ -40,7 +40,7 @@ enableEmoji = true
 [params]
   env = "production"
   description = "记录机器学习、云操作系统与计算理论的学习过程"
-  author = "颜文字<('o')>"
+  author = "<('o')>"
 
   defaultTheme = "auto"          # auto / light / dark，跟随系统
   disableThemeToggle = false
@@ -60,7 +60,7 @@ enableEmoji = true
   ShowFullTextinRSS = true
 
   [params.homeInfoParams]
-    Title = "你好，我是颜文字<('o')>"
+    Title = "你好，我是<('o')>"
     Content = "存放课程笔记与实验记录：机器学习、云操作系统、计算理论。写给自己复习，也希望对别人有用。"
 
   [[params.socialIcons]]

@@ -9,7 +9,7 @@ ShowReadingTime: false
 ShowWordCount: false
 ---
 
-这里是一个学生的个人学习笔记站，网名「颜文字<('o')>」。
+这里是一个学生的个人学习笔记站，网名「<('o')>」。
 
 在学的东西：
 
