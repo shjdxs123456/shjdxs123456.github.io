@@ -30,10 +30,17 @@ if ($LASTEXITCODE -ne 0) {
 
 Write-Host ""
 Write-Host "[2/3] 推送到 GitHub ..."
-git push
-if ($LASTEXITCODE -ne 0) {
+# 这条链路经常被重置，失败就自动重试几次
+$pushed = $false
+foreach ($i in 1..5) {
+    Write-Host "  第 $i 次尝试 ..."
+    git push
+    if ($LASTEXITCODE -eq 0) { $pushed = $true; break }
+    if ($i -lt 5) { Write-Host "  连接被重置，8 秒后重试"; Start-Sleep -Seconds 8 }
+}
+if (-not $pushed) {
     Write-Host ""
-    Write-Host "推送失败：网络不通或 SSH 密钥失效。稍后重试，或检查 git remote -v。"
+    Write-Host "推送失败：5 次都没连上，检查网络或代理后再运行一次。"
     Read-Host "回车关闭"
     exit 1
 }
