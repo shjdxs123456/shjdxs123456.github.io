@@ -1,0 +1,13 @@
+# Hugo 构建产物
+public/
+resources/_gen/
+.hugo_build.lock
+
+# 本地工具与缓存，不进仓库
+.tools/
+.credcheck.txt
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini

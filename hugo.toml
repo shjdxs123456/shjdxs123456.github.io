@@ -1,0 +1,104 @@
+baseURL = "https://shjdxs123456.github.io/"
+title = "颜文字<('o')>的笔记"
+theme = "PaperMod"
+
+languageCode = "zh-cn"
+defaultContentLanguage = "zh-cn"
+hasCJKLanguage = true
+enableRobotsTXT = true
+enableEmoji = true
+
+# 分页（Hugo 0.128 之后写在 [pagination] 里）
+[pagination]
+  pagerSize = 10
+
+# 首页额外输出 JSON，供站内搜索使用
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true          # 允许在 Markdown 里直接写 HTML
+  # 关掉智能引号，否则 <('o')> 这种颜文字会被改成弯引号
+  [markup.goldmark.extensions.typographer]
+    disable = true
+  [markup.highlight]
+    noClasses = false
+    lineNos = false
+    codeFences = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+    ordered = false
+  # 让 $...$ / $$...$$ 原样传给 KaTeX 渲染数学公式
+  [markup.goldmark.extensions.passthrough]
+    enable = true
+    [markup.goldmark.extensions.passthrough.delimiters]
+      block = [['\[', '\]'], ['$$', '$$']]
+      inline = [['\(', '\)']]
+
+[params]
+  env = "production"
+  description = "记录机器学习、云操作系统与计算理论的学习过程"
+  author = "颜文字<('o')>"
+
+  defaultTheme = "auto"          # auto / light / dark，跟随系统
+  disableThemeToggle = false
+  disableScrollToTop = false
+  DateFormat = "2006-01-02"
+
+  mainSections = ["posts"]
+  ShowToc = true                 # 文章右侧目录
+  TocOpen = false
+  ShowCodeCopyButtons = true
+  ShowReadingTime = true
+  ShowWordCount = true
+  ShowBreadCrumbs = true
+  ShowPostNavLinks = true
+  ShowShareButtons = false
+  ShowRssButtonInSectionTermList = true
+  ShowFullTextinRSS = true
+
+  [params.homeInfoParams]
+    Title = "你好，我是颜文字<('o')>"
+    Content = "存放课程笔记与实验记录：机器学习、云操作系统、计算理论。写给自己复习，也希望对别人有用。"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/shjdxs123456"
+  [[params.socialIcons]]
+    name = "rss"
+    url = "/index.xml"
+
+  [params.assets]
+    disableFingerprinting = false
+
+  [params.footer]
+    hideCopyright = false
+
+[menu]
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "archives"
+    name = "归档"
+    url = "/archives/"
+    weight = 20
+  [[menu.main]]
+    identifier = "tags"
+    name = "标签"
+    url = "/tags/"
+    weight = 30
+  [[menu.main]]
+    identifier = "search"
+    name = "搜索"
+    url = "/search/"
+    weight = 40
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 50
