@@ -39,7 +39,7 @@ enableEmoji = true
 
 [params]
   env = "production"
-  description = "记录机器学习、云操作系统与计算理论的学习过程"
+  description = "记录学习的内容"
   author = "<('o')>"
 
   defaultTheme = "auto"          # auto / light / dark，跟随系统
@@ -61,7 +61,7 @@ enableEmoji = true
 
   [params.homeInfoParams]
     Title = "你好，我是<('o')>"
-    Content = "存放课程笔记与实验记录：机器学习、云操作系统、计算理论。写给自己复习，也希望对别人有用。"
+    Content = "存放学习的总结和思考"
 
   [[params.socialIcons]]
     name = "github"
