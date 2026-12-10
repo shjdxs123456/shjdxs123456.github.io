@@ -7,7 +7,7 @@ tags: ["总结"]
 categories: ["杂记"]
 math: true
 cover:
-  image: "cover.png"
+  image: "/images/welcome-cover.png"
   alt: "博客封面"
   caption: ""
 ---
